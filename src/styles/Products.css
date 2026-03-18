@@ -22,17 +22,26 @@
   box-shadow: var(--shadow-lg);
 }
 
-.product-image-placeholder {
-  height: 200px;
-  background: linear-gradient(135deg, var(--gray-200) 0%, var(--gray-300) 100%);
+.product-image-box {
+  height: 250px;
+  background-color: var(--white);
   position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
+  padding: var(--spacing-lg);
+  overflow: hidden;
 }
 
-.paint-emoji {
-  font-size: 4rem;
+.product-img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover .product-img {
+  transform: scale(1.1) rotate(2deg);
 }
 
 .product-tag {
@@ -43,8 +52,10 @@
   color: var(--white);
   padding: 4px 12px;
   border-radius: var(--radius-full);
-  font-size: 0.8rem;
-  font-weight: 700;
+  font-size: 0.75rem;
+  font-weight: 800;
+  z-index: 2;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
 }
 
 [dir="rtl"] .product-tag {
@@ -54,54 +65,55 @@
 
 .product-info {
   padding: var(--spacing-lg);
+  background-color: var(--white);
+}
+
+.product-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-xs);
 }
 
 .product-brand {
-  font-size: 0.8rem;
+  font-size: 0.75rem;
   text-transform: uppercase;
-  color: var(--gray-600);
+  color: var(--gray-500);
+  font-weight: 700;
   letter-spacing: 1px;
 }
 
 .product-name {
-  font-size: 1.15rem;
-  margin: var(--spacing-xs) 0 var(--spacing-sm);
-  color: var(--secondary);
-}
-
-.product-rating {
-  display: flex;
-  gap: 2px;
-  margin-bottom: var(--spacing-md);
-}
-
-.product-footer {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  border-top: 1px solid var(--gray-100);
-  padding-top: var(--spacing-md);
-}
-
-.product-price {
   font-size: 1.25rem;
-  font-weight: 800;
+  margin-bottom: var(--spacing-md);
   color: var(--secondary);
+  font-weight: 700;
+  line-height: 1.2;
 }
 
-.add-to-cart {
-  width: 40px;
-  height: 40px;
-  border-radius: var(--radius-md);
-  background-color: var(--secondary);
-  color: var(--white);
+.product-pricing {
+  margin-bottom: var(--spacing-lg);
+}
+
+.price-stack {
   display: flex;
-  align-items: center;
-  justify-content: center;
-  transition: background 0.3s ease;
+  flex-direction: column;
 }
 
-.add-to-cart:hover {
-  background-color: var(--primary);
+.old-price {
+  font-size: 0.9rem;
+  color: var(--gray-400);
+  text-decoration: line-through;
+  line-height: 1;
+}
+
+.current-price {
+  font-size: 1.5rem;
+  font-weight: 900;
   color: var(--secondary);
+}
+
+.btn-sm {
+  padding: 10px 16px !important;
+  font-size: 0.9rem !important;
 }

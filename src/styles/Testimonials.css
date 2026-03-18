@@ -10,36 +10,42 @@
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-md);
   position: relative;
-  border-top: 4px solid var(--primary);
+  transition: transform 0.3s ease;
 }
 
-.quote-icon {
-  color: var(--gray-200);
-  margin-bottom: var(--spacing-md);
+.testimonial-card:hover {
+  transform: translateY(-5px);
 }
 
-.testimonial-text {
-  font-size: 1.1rem;
-  font-style: italic;
-  color: var(--secondary);
-  margin-bottom: var(--spacing-lg);
-  line-height: 1.8;
-}
-
-.testimonial-author {
+.testimonial-header {
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  border-top: 1px solid var(--gray-100);
-  padding-top: var(--spacing-md);
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-lg);
+}
+
+.author-photo {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--primary);
 }
 
 .author-name {
-  font-weight: 700;
+  font-weight: 800;
+  display: block;
   color: var(--secondary);
 }
 
 .author-stars {
   color: var(--primary);
-  font-size: 1.2rem;
+  font-size: 1rem;
+}
+
+.testimonial-text {
+  font-size: 1.05rem;
+  font-style: italic;
+  color: var(--gray-700);
+  line-height: 1.6;
 }

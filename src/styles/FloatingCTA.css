@@ -1,0 +1,48 @@
+.floating-cta {
+  position: fixed;
+  bottom: 100px;
+  right: 30px;
+  background-color: var(--secondary);
+  color: var(--white);
+  padding: 12px 24px;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  z-index: 998;
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  font-weight: 700;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.floating-cta:hover {
+  transform: translateY(-5px);
+  background-color: var(--black);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+}
+
+.cta-icon-box {
+  width: 32px;
+  height: 32px;
+  background-color: var(--primary);
+  color: var(--secondary);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+[dir="rtl"] .floating-cta {
+  right: auto;
+  left: 30px;
+}
+
+@media (max-width: 768px) {
+  .floating-cta {
+    bottom: 85px;
+    right: 20px;
+    padding: 10px 18px;
+    font-size: 0.9rem;
+  }
+}

@@ -1,14 +1,17 @@
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
+import TrustSection from './components/TrustSection';
 import Categories from './components/Categories';
 import ProductsShowcase from './components/ProductsShowcase';
+import BeforeAfter from './components/BeforeAfter';
 import Brands from './components/Brands';
-import Promotions from './components/Promotions';
+import SpecialOffer from './components/SpecialOffer';
 import WhyUs from './components/WhyUs';
 import Gallery from './components/Gallery';
 import Testimonials from './components/Testimonials';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
+import FloatingCTA from './components/FloatingCTA';
 import { MessageCircle } from 'lucide-react';
 import './styles/App.css';
 
@@ -19,15 +22,20 @@ function App() {
       <main>
         <Hero />
         <Brands />
+        <TrustSection />
         <Categories />
-        <WhyUs />
+        <BeforeAfter />
         <ProductsShowcase />
-        <Promotions />
+        <SpecialOffer />
+        <WhyUs />
         <Gallery />
         <Testimonials />
         <Contact />
       </main>
       <Footer />
+      
+      {/* Conversion Overlays */}
+      <FloatingCTA />
       
       {/* Sticky WhatsApp Button */}
       <a 

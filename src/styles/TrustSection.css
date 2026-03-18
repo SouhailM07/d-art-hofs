@@ -1,0 +1,111 @@
+.trust-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: var(--spacing-xxl);
+  align-items: center;
+}
+
+.trust-items-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+  margin-top: var(--spacing-xl);
+}
+
+.trust-card {
+  display: flex;
+  gap: var(--spacing-md);
+  background: var(--white);
+  padding: var(--spacing-lg);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--gray-200);
+  transition: transform 0.3s ease;
+}
+
+.trust-card:hover {
+  transform: translateX(10px);
+  border-color: var(--primary);
+}
+
+[dir="rtl"] .trust-card:hover {
+  transform: translateX(-10px);
+}
+
+.trust-icon-box {
+  width: 50px;
+  height: 50px;
+  background-color: var(--gray-100);
+  color: var(--primary);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.trust-text h4 {
+  font-size: 1.1rem;
+  margin-bottom: 4px;
+  color: var(--secondary);
+}
+
+.trust-text p {
+  font-size: 0.9rem;
+  color: var(--gray-600);
+  line-height: 1.4;
+}
+
+.trust-image-wrapper {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+
+.trust-main-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.trust-experience-badge {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  background-color: var(--primary);
+  color: var(--secondary);
+  padding: 15px 25px;
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: var(--shadow-lg);
+  font-weight: 900;
+  border: 2px solid var(--white);
+}
+
+[dir="rtl"] .trust-experience-badge {
+  right: auto;
+  left: 20px;
+}
+
+.trust-experience-badge .years {
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.trust-experience-badge .label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+}
+
+@media (max-width: 992px) {
+  .trust-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .trust-visual {
+    order: -1;
+  }
+}

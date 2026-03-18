@@ -13,9 +13,14 @@ const resources = {
       },
       hero: {
         title: "Transformez vos espaces avec des couleurs premium",
-        subtitle: "Peinture de qualité pour maisons, entreprises et projets professionnels",
+        subtitle: "Peintures bâtiment, bois, industrie et carrosserie",
         cta_products: "Voir nos produits",
-        cta_contact: "Contactez-nous"
+        cta_contact: "Contactez-nous",
+        badges: [
+          "Produits originaux",
+          "Conseils professionnels",
+          "Prix compétitifs"
+        ]
       },
       categories: {
         title: "Nos Gammes",
@@ -61,10 +66,15 @@ const resources = {
         contact: "اتصل بنا"
       },
       hero: {
-        title: "ارتقِ بمساحاتك بألوان فاخرة",
-        subtitle: "دهانات عالية الجودة للمنازل، الشركات والمشاريع الاحترافية",
+        title: "ارتقِ بمساحتك بألوان فاخرة",
+        subtitle: "دهانات المباني، الخشب، الصناعية ودهانات السيارات",
         cta_products: "تصفح منتجاتنا",
-        cta_contact: "اتصل بنا"
+        cta_contact: "اتصل بنا",
+        badges: [
+          "منتجات أصلية",
+          "نصائح مهنية",
+          "أسعار تنافسية"
+        ]
       },
       categories: {
         title: "مجموعاتنا",
