@@ -1,0 +1,107 @@
+.bg-gray {
+  background-color: var(--gray-100);
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: var(--spacing-xl);
+}
+
+.product-card {
+  background-color: var(--white);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  transition: all 0.3s ease;
+  border: 1px solid var(--gray-200);
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+}
+
+.product-image-placeholder {
+  height: 200px;
+  background: linear-gradient(135deg, var(--gray-200) 0%, var(--gray-300) 100%);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.paint-emoji {
+  font-size: 4rem;
+}
+
+.product-tag {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background-color: var(--accent);
+  color: var(--white);
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+[dir="rtl"] .product-tag {
+  left: auto;
+  right: 15px;
+}
+
+.product-info {
+  padding: var(--spacing-lg);
+}
+
+.product-brand {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  color: var(--gray-600);
+  letter-spacing: 1px;
+}
+
+.product-name {
+  font-size: 1.15rem;
+  margin: var(--spacing-xs) 0 var(--spacing-sm);
+  color: var(--secondary);
+}
+
+.product-rating {
+  display: flex;
+  gap: 2px;
+  margin-bottom: var(--spacing-md);
+}
+
+.product-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid var(--gray-100);
+  padding-top: var(--spacing-md);
+}
+
+.product-price {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--secondary);
+}
+
+.add-to-cart {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-md);
+  background-color: var(--secondary);
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.3s ease;
+}
+
+.add-to-cart:hover {
+  background-color: var(--primary);
+  color: var(--secondary);
+}

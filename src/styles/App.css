@@ -1,0 +1,48 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+.text-center { text-align: center; }
+.spacer-lg { height: var(--spacing-xl); }
+
+.whatsapp-sticky {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 60px;
+  height: 60px;
+  background-color: #25D366;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.whatsapp-sticky:hover {
+  transform: scale(1.1) rotate(5deg);
+  background-color: #128C7E;
+}
+
+[dir="rtl"] .whatsapp-sticky {
+  right: auto;
+  left: 30px;
+}
+
+@media (max-width: 768px) {
+  .whatsapp-sticky {
+    bottom: 20px;
+    right: 20px;
+    width: 50px;
+    height: 50px;
+  }
+}

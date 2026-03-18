@@ -1,0 +1,67 @@
+.brands-section {
+  background-color: var(--white);
+  overflow: hidden;
+}
+
+.mb-lg { margin-bottom: var(--spacing-xxl); }
+
+.brands-slider {
+  position: relative;
+  width: 100%;
+  display: flex;
+}
+
+.brands-track {
+  display: flex;
+  gap: 60px;
+  animation: scroll 30s linear infinite;
+  align-items: center;
+}
+
+.brand-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-sm);
+  min-width: 120px;
+  opacity: 0.6;
+  transition: opacity 0.3s ease;
+}
+
+.brand-item:hover {
+  opacity: 1;
+}
+
+.brand-logo-placeholder {
+  width: 80px;
+  height: 80px;
+  background-color: var(--gray-100);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+  font-size: 1.5rem;
+  color: var(--gray-400);
+  border: 1px solid var(--gray-200);
+}
+
+.brand-name {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--gray-600);
+}
+
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(calc(-180px * 5)); }
+}
+
+[dir="rtl"] .brands-track {
+  animation: scrollRTL 30s linear infinite;
+}
+
+@keyframes scrollRTL {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(calc(180px * 5)); }
+}
