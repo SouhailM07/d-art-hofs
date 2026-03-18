@@ -118,22 +118,51 @@
 }
 
 @media (max-width: 768px) {
+  .hero {
+    height: auto;
+    min-height: 80vh;
+    padding: 120px 0 60px;
+  }
+
   .hero-badges {
     justify-content: center;
+    gap: 8px;
   }
   
+  .hero-badge-item {
+    font-size: 0.8rem;
+    padding: 4px 12px;
+  }
+
   .hero-content {
     text-align: center;
     margin: 0 auto;
+  }
+
+  .hero-title {
+    font-size: 2.2rem;
+    margin-bottom: var(--spacing-md);
+  }
+
+  .hero-subtitle {
+    font-size: 1.1rem;
+    margin-bottom: var(--spacing-xl);
+    padding: 0 var(--spacing-md);
   }
   
   .hero-actions {
     flex-direction: column;
     align-items: stretch;
     gap: var(--spacing-md);
+    padding: 0 var(--spacing-md);
   }
   
   .hero-overlay {
     background: rgba(26, 26, 26, 0.7);
+  }
+
+  .btn-lg {
+    padding: 14px 24px !important;
+    font-size: 1rem !important;
   }
 }

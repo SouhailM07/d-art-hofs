@@ -93,8 +93,26 @@
   transform: translateX(-10px);
 }
 
+@media (max-width: 768px) {
+  .category-visual-card {
+    height: 300px;
+  }
+  
+  .cat-content {
+    padding: var(--spacing-lg);
+  }
+  
+  .cat-label {
+    font-size: 1.25rem;
+  }
+}
+
 @media (max-width: 576px) {
+  .categories-visual-grid {
+    grid-template-columns: 1fr;
+  }
+  
   .categories-grid {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr;
   }
 }

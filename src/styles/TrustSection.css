@@ -103,9 +103,25 @@
 @media (max-width: 992px) {
   .trust-grid {
     grid-template-columns: 1fr;
+    gap: var(--spacing-xl);
   }
   
   .trust-visual {
     order: -1;
+  }
+}
+
+@media (max-width: 576px) {
+  .trust-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: var(--spacing-md);
+  }
+
+  .trust-experience-badge {
+    padding: 10px 20px;
+    bottom: 15px;
+    right: 15px;
   }
 }

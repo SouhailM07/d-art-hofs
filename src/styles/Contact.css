@@ -56,7 +56,18 @@
 
 .main-label {
   font-size: 1.4rem;
-  font-weight: 900;
+  font-weight: 1000;
+}
+
+@media (max-width: 576px) {
+  .main-label {
+    font-size: 1.15rem;
+  }
+  
+  .contact-btn {
+    padding: 16px 20px;
+    gap: var(--spacing-md);
+  }
 }
 
 .contact-details-grid {
